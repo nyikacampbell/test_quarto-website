@@ -8,14 +8,19 @@ project:
 execute: 
   freeze: auto
 
+### This is the part that builds the whole website
 website:
   favicon: content/images/lter.png
   title: "LTER Quarto Website Template"
+ 
+  ### This url is only about which repo the git action is delivered to. issues is the most common
   repo-url: https://github.com/lter/quarto-website-template
   repo-actions: [issue]
+  
   navbar:
     background: primary
     right: 
+    ### this is the git octocat
       - icon: github
         href: https://github.com/lter/quarto-website-template
   sidebar:
