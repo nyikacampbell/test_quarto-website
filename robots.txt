@@ -1,1 +1,1 @@
-Sitemap: https://lter.github.io/quarto-website-template/sitemap.xml
+Sitemap: https://nyikacampbell.github.io/test_quarto-website/sitemap.xml
