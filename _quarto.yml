@@ -44,4 +44,4 @@ format:
     theme:
       light: _extensions/lter/lter_scss-theme/theme_lter-edu-light.scss
       dark: _extensions/lter/lter_scss-theme/theme_lter-edu-dark.scss
-    mainfont: Open Sans
+    mainfont: Garamond
