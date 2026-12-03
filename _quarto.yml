@@ -10,11 +10,11 @@ execute:
 
 ### This is the part that builds the whole website
 website:
-  favicon: content/images/lter.png
-  title: "LTER Quarto Website Template"
+  favicon: content/images/favicon.svg
+  title: "Nyika's Test Quarto Website"
  
   ### This url is only about which repo the git action is delivered to. issues is the most common
-  repo-url: https://github.com/lter/quarto-website-template
+  repo-url: https://github.com/nyikacampbell/test_quarto-website
   repo-actions: [issue]
   
   navbar:
@@ -33,7 +33,7 @@ website:
           - text: "Page 1"
             href: content/page-01.qmd
   page-footer: 
-    center: "&copy; 2026 LTER"
+    center: "&copy; 2026 Nyika Campbell"
     background: secondary
 
 format:
@@ -42,6 +42,6 @@ format:
     link-external-newwindow: true
     link-external-icon: false
     theme:
-      light: _extensions/lter/lter_scss-theme/theme_lter-edu-light.scss
-      dark: _extensions/lter/lter_scss-theme/theme_lter-edu-dark.scss
+      light: _extensions/nyika/nyika_scss-theme/theme_nyika_light.scss
+      dark: _extensions/nyika/nyika_scss-theme/theme_nyika_dark.scss
     mainfont: Garamond

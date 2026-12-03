@@ -1,23 +1,26 @@
 /*-- scss:defaults --*/
 
 // Colors
-$lter-green-1: #97AE3F;
-$lter-green-2: #5A5C37;
-$lter-green-3: #374228;
-$lter-blue-1: #209ACA;
-$lter-blue-2: #4AB2CB;
-$lter-tan: #B89E92;
-$lter-yellow: #FFDF1D;
-$lter-orange: #DA6641;
+/* Nyika custom theme colors (see _extensions/nyika/theme-colors.md) */
+$sage: #6E7B4A;
+$olive: #53571D;
+$forest: #194434;
+$navy: #0C283F;
+$slate: #727588;
+$ochre: #935C13;
+$amber: #EE9E00;
+$terracotta: #C96F2F;
+$brick: #AA411D;
+$mustard: #BCA21A;
 
 /* generally useful other colors */
-$cream: #F4F3EE;
+$cream: #D9D3C4;
 $gray-0: #d6d6d6;
 $gray-1: #BCB8B1;
 $gray-2: #8A817C;
 $gray-3: #222823;
 $gray-4: #191919;
-$black: #08090A;
+$black: #000000;
 
 // Fonts
 $font-size: 25px;
@@ -25,21 +28,21 @@ $font-size: 25px;
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&family=Open+Sans:wght@300&display=swap');
 
 // Base document colors
-$navbar-bg: $lter-green-1; // navbar
+$navbar-bg: $sage; // navbar
 $navbar-fg: $cream; // navbar foreground elements
-$sidebar-bg: $lter-blue-1; // sidebar
+$sidebar-bg: $navy; // sidebar
 $sidebar-fg: $cream; // sidebar foreground elements
-$navbar-hl: $lter-green-3; // highlight color when on a page
-$body-bg: $black; // page background
-$body-color: $cream; // page text
-$footer-bg: $lter-green-2; // footer
+$navbar-hl: $forest; // highlight color when on a page
+$body-bg: $cream; // page background
+$body-color: $black; // page text
+$footer-bg: $olive; // footer
 $footer-fg: $gray-0; // footer text
-$link-color: $lter-tan; // hyperlinks
+$link-color: darken($slate, 25%); // hyperlinks (darkened for contrast against light background)
 
 // Code text
-$code-bg: $gray-3; // inline code background color
-$code-block-bg: $gray-3; // code block background color
-$code-color: $lter-green-1; // inline code text color
+$code-bg: $gray-0; // inline code background color
+$code-block-bg: $gray-0; // code block background color
+$code-color: $olive; // inline code text color
 
 /*-- scss:rules --*/
 
@@ -47,21 +50,21 @@ $code-color: $lter-green-1; // inline code text color
 pre code:not(.sourceCode) { background-color: $gray-0; }
 
 // Active tabset panel (tab then tab content)
-.nav-tabs .nav-link.active { 
-  background-color: $gray-3; 
-  color: $cream; }
-.tab-content { background-color: $gray-3; 
-  color: $cream; }
+.nav-tabs .nav-link.active {
+  background-color: #FFF;
+  color: $black; }
+.tab-content { background-color: #FFF;
+  color: $black; }
 
 // Improve contrast to callout backgrounds
-.callout-body { 
-  background-color: $gray-3; 
-  color: $cream; }
+.callout-body {
+  background-color: #FFF;
+  color: $black; }
 
 // Highlight dropdown element as mouse goes over it
 .dropdown-menu{
-  --bs-dropdown-link-hover-color: #222823;
-  --bs-dropdown-link-hover-bg: #209ACA; }
+  --bs-dropdown-link-hover-color: #{$cream};
+  --bs-dropdown-link-hover-bg: #{$slate}; }
 
 // Underline URLs
 .reveal .slide a { text-decoration: underline; }
